@@ -1,0 +1,6 @@
+export { Dock } from "./Dock"
+export { DockMenu } from "./DockMenu"
+export { DockButton } from "./DockButton"
+export { DockSlider } from "./DockSlider"
+export { DockHint } from "./DockHint"
+export { useAutoHide } from "./useAutoHide"
